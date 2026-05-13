@@ -1,0 +1,27 @@
+ssh -i your-key.pem ubuntu@YOUR_PUBLIC_IP
+
+mkdir website
+cd website
+
+
+nano index.html
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My EC2 Site</title>
+</head>
+<body>
+  <h1>Hello from EC2</h1>
+</body>
+</html>
+
+CTRL + O
+Enter
+CTRL + X
+
+
+python3 -m http.server 8000
+
+http://YOUR_PUBLIC_IP:8000
